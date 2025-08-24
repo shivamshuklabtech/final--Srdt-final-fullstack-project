@@ -1,0 +1,106 @@
+{
+  "info": {
+    "name": "QuotePoster v3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Signup",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\": \"testuser\", \"password\": \"testpass123\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/signup/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "signup",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\": \"testuser\", \"password\": \"testpass123\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/login/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "login",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Quotes",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/quotes/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "quotes",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Quote",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"text\": \"Hello from Postman!\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/quotes/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "quotes",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
